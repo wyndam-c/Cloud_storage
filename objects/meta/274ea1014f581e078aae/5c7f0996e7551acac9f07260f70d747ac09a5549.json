@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "scopeId": "274ea1014f581e078aae",
+  "snapshotId": "5c7f0996e7551acac9f07260f70d747ac09a5549",
+  "label": "斗破苍穹",
+  "source": {
+    "kind": "character",
+    "chatId": "斗破苍穹 - 2026-06-10@00h55m50s830ms",
+    "groupId": "",
+    "avatarUrl": "斗破苍穹.png",
+    "characterName": "斗破苍穹",
+    "groupName": "",
+    "userName": "潇潇",
+    "currentName": "斗破苍穹",
+    "aliasKey": "274ea1014f581e078aae",
+    "scopeKey": "274ea1014f581e078aae"
+  },
+  "createdAt": 1781978763618,
+  "trigger": "manual",
+  "triggerLabel": "手动备份",
+  "mode": "manual",
+  "customName": "",
+  "pinned": false,
+  "milestoneLabel": "",
+  "fingerprint": "6016bab769683084cf976f8de99e336926f295f3",
+  "messageCount": 300,
+  "lastMessagePreview": "</konatan_planning~> 【萧炎抱着潇潇，顺着螺旋楼梯稳步向上攀登。】 【塔底的暗红色光芒逐渐被上方通道里镶嵌的月光石清冷光辉所取代。】 【潇潇趴在萧炎的肩膀上，琉璃色的瞳孔滴溜溜地转动着。她吸了吸鼻子，原本萦绕在周身那股甜润如蜜糖的栀子花香，突然发生了一点微妙的转变。】 【甜味迅速褪去，取而代之的是…",
+  "lastMessageName": "斗破苍穹",
+  "lastMessageAt": "2026-06-20T17:25:39.745Z",
+  "resources": [
+    {
+      "kind": "character_card",
+      "role": "scope_character",
+      "hash": "e57c115738d6071c1d5b1519ff6f9a1acaff9d10",
+      "fileName": "斗破苍穹.png",
+      "extension": ".png",
+      "displayName": "斗破苍穹",
+      "avatarUrl": "斗破苍穹.png",
+      "ownerAvatarUrl": "",
+      "groupId": "",
+      "groupName": "",
+      "worldName": ""
+    },
+    {
+      "kind": "persona_avatar",
+      "role": "scope_persona_connection",
+      "hash": "76b727ee87abd1777d311b4cca5691e5aacab458",
+      "fileName": "1753090181857-.png",
+      "extension": ".png",
+      "displayName": "潇潇",
+      "avatarUrl": "1753090181857-.png",
+      "ownerAvatarUrl": "",
+      "groupId": "",
+      "groupName": "",
+      "worldName": ""
+    },
+    {
+      "kind": "persona_profile",
+      "role": "scope_persona_connection",
+      "hash": "e2510215e259f9c0ef2eb54d45c16948c7b7fc39",
+      "fileName": "1753090181857-.json",
+      "extension": ".json",
+      "displayName": "潇潇",
+      "avatarUrl": "1753090181857-.png",
+      "ownerAvatarUrl": "",
+      "groupId": "",
+      "groupName": "",
+      "worldName": ""
+    }
+  ],
+  "snapshotPath": "objects/snapshots/274ea1014f581e078aae/5c7f0996e7551acac9f07260f70d747ac09a5549.jsonl",
+  "publishedByDevices": [
+    {
+      "deviceId": "device-d01505b03273",
+      "deviceName": "wyndam",
+      "firstUploadedAt": 1781990798548,
+      "lastUploadedAt": 1781990798548
+    }
+  ],
+  "publishedFrom": {
+    "deviceId": "device-d01505b03273",
+    "deviceName": "wyndam",
+    "firstUploadedAt": 1781990798548,
+    "lastUploadedAt": 1781990798548
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "updatedAt": 1781990798826,
+  "scopeCount": 3,
+  "snapshotCount": 3,
+  "deviceCount": 1,
+  "scopes": [
+    {
+      "scopeId": "274ea1014f581e078aae",
+      "label": "斗破苍穹",
+      "source": {
+        "kind": "character",
+        "chatId": "斗破苍穹 - 2026-06-10@00h55m50s830ms",
+        "groupId": "",
+        "avatarUrl": "斗破苍穹.png",
+        "characterName": "斗破苍穹",
+        "groupName": "",
+        "userName": "潇潇",
+        "currentName": "斗破苍穹",
+        "aliasKey": "274ea1014f581e078aae",
+        "scopeKey": "274ea1014f581e078aae"
+      },
+      "updatedAt": 1781978763618,
+      "entryCount": 1,
+      "deviceCount": 1,
+      "devices": [
+        {
+          "deviceId": "device-d01505b03273",
+          "deviceName": "wyndam"
+        }
+      ],
+      "latestEntry": {
+        "snapshotId": "5c7f0996e7551acac9f07260f70d747ac09a5549",
+        "createdAt": 1781978763618,
+        "trigger": "manual",
+        "triggerLabel": "手动备份",
+        "mode": "manual",
+        "customName": "",
+        "pinned": false,
+        "milestoneLabel": "",
+        "fingerprint": "6016bab769683084cf976f8de99e336926f295f3",
+        "messageCount": 300,
+        "lastMessagePreview": "</konatan_planning~> 【萧炎抱着潇潇，顺着螺旋楼梯稳步向上攀登。】 【塔底的暗红色光芒逐渐被上方通道里镶嵌的月光石清冷光辉所取代。】 【潇潇趴在萧炎的肩膀上，琉璃色的瞳孔滴溜溜地转动着。她吸了吸鼻子，原本萦绕在周身那股甜润如蜜糖的栀子花香，突然发生了一点微妙的转变。】 【甜味迅速褪去，取而代之的是…",
+        "lastMessageName": "斗破苍穹",
+        "lastMessageAt": "2026-06-20T17:25:39.745Z",
+        "label": "斗破苍穹",
+        "source": {
+          "kind": "character",
+          "chatId": "斗破苍穹 - 2026-06-10@00h55m50s830ms",
+          "groupId": "",
+          "avatarUrl": "斗破苍穹.png",
+          "characterName": "斗破苍穹",
+          "groupName": "",
+          "userName": "潇潇",
+          "currentName": "斗破苍穹",
+          "aliasKey": "274ea1014f581e078aae",
+          "scopeKey": "274ea1014f581e078aae"
+        },
+        "resources": [
+          {
+            "kind": "character_card",
+            "role": "scope_character",
+            "hash": "e57c115738d6071c1d5b1519ff6f9a1acaff9d10",
+            "fileName": "斗破苍穹.png",
+            "extension": ".png",
+            "displayName": "斗破苍穹",
+            "avatarUrl": "斗破苍穹.png",
+            "ownerAvatarUrl": "",
+            "groupId": "",
+            "groupName": "",
+            "worldName": ""
+          },
+          {
+            "kind": "persona_avatar",
+            "role": "scope_persona_connection",
+            "hash": "76b727ee87abd1777d311b4cca5691e5aacab458",
+            "fileName": "1753090181857-.png",
+            "extension": ".png",
+            "displayName": "潇潇",
+            "avatarUrl": "1753090181857-.png",
+            "ownerAvatarUrl": "",
+            "groupId": "",
+            "groupName": "",
+            "worldName": ""
+          },
+          {
+            "kind": "persona_profile",
+            "role": "scope_persona_connection",
+            "hash": "e2510215e259f9c0ef2eb54d45c16948c7b7fc39",
+            "fileName": "1753090181857-.json",
+            "extension": ".json",
+            "displayName": "潇潇",
+            "avatarUrl": "1753090181857-.png",
+            "ownerAvatarUrl": "",
+            "groupId": "",
+            "groupName": "",
+            "worldName": ""
+          }
+        ],
+        "resourceSummary": {
+          "totalCount": 3,
+          "characterCardCount": 1,
+          "worldInfoCount": 0,
+          "groupDefinitionCount": 0,
+          "personaAvatarCount": 1,
+          "personaProfileCount": 1
+        },
+        "publishedByDevices": [
+          "device-d01505b03273"
+        ]
+      },
+      "entries": [
+        {
+          "snapshotId": "5c7f0996e7551acac9f07260f70d747ac09a5549",
+          "createdAt": 1781978763618,
+          "trigger": "manual",
+          "triggerLabel": "手动备份",
+          "mode": "manual",
+          "customName": "",
+          "pinned": false,
+          "milestoneLabel": "",
+          "fingerprint": "6016bab769683084cf976f8de99e336926f295f3",
+          "messageCount": 300,
+          "lastMessagePreview": "</konatan_planning~> 【萧炎抱着潇潇，顺着螺旋楼梯稳步向上攀登。】 【塔底的暗红色光芒逐渐被上方通道里镶嵌的月光石清冷光辉所取代。】 【潇潇趴在萧炎的肩膀上，琉璃色的瞳孔滴溜溜地转动着。她吸了吸鼻子，原本萦绕在周身那股甜润如蜜糖的栀子花香，突然发生了一点微妙的转变。】 【甜味迅速褪去，取而代之的是…",
+          "lastMessageName": "斗破苍穹",
+          "lastMessageAt": "2026-06-20T17:25:39.745Z",
+          "label": "斗破苍穹",
+          "source": {
+            "kind": "character",
+            "chatId": "斗破苍穹 - 2026-06-10@00h55m50s830ms",
+            "groupId": "",
+            "avatarUrl": "斗破苍穹.png",
+            "characterName": "斗破苍穹",
+            "groupName": "",
+            "userName": "潇潇",
+            "currentName": "斗破苍穹",
+            "aliasKey": "274ea1014f581e078aae",
+            "scopeKey": "274ea1014f581e078aae"
+          },
+          "resources": [
+            {
+              "kind": "character_card",
+              "role": "scope_character",
+              "hash": "e57c115738d6071c1d5b1519ff6f9a1acaff9d10",
+              "fileName": "斗破苍穹.png",
+              "extension": ".png",
+              "displayName": "斗破苍穹",
+              "avatarUrl": "斗破苍穹.png",
+              "ownerAvatarUrl": "",
+              "groupId": "",
+              "groupName": "",
+              "worldName": ""
+            },
+            {
+              "kind": "persona_avatar",
+              "role": "scope_persona_connection",
+              "hash": "76b727ee87abd1777d311b4cca5691e5aacab458",
+              "fileName": "1753090181857-.png",
+              "extension": ".png",
+              "displayName": "潇潇",
+              "avatarUrl": "1753090181857-.png",
+              "ownerAvatarUrl": "",
+              "groupId": "",
+              "groupName": "",
+              "worldName": ""
+            },
+            {
+              "kind": "persona_profile",
+              "role": "scope_persona_connection",
+              "hash": "e2510215e259f9c0ef2eb54d45c16948c7b7fc39",
+              "fileName": "1753090181857-.json",
+              "extension": ".json",
+              "displayName": "潇潇",
+              "avatarUrl": "1753090181857-.png",
+              "ownerAvatarUrl": "",
+              "groupId": "",
+              "groupName": "",
+              "worldName": ""
+            }
+          ],
+          "resourceSummary": {
+            "totalCount": 3,
+            "characterCardCount": 1,
+            "worldInfoCount": 0,
+            "groupDefinitionCount": 0,
+            "personaAvatarCount": 1,
+            "personaProfileCount": 1
+          },
+          "publishedByDevices": [
+            "device-d01505b03273"
+          ]
+        }
+      ]
+    },
+    {
+      "scopeId": "329d4d11aa78f183dc75",
+      "label": "江棠",
+      "source": {
+        "kind": "character",
+        "chatId": "江棠 - 2026-06-19@23h13m55s526ms",
+        "groupId": "",
+        "avatarUrl": "江棠.png",
+        "characterName": "江棠",
+        "groupName": "",
+        "userName": "皓",
+        "currentName": "江棠",
+        "aliasKey": "329d4d11aa78f183dc75",
+        "scopeKey": "329d4d11aa78f183dc75"
+      },
+      "updatedAt": 1781968914533,
+      "entryCount": 1,
+      "deviceCount": 1,
+      "devices": [
+        {
+          "deviceId": "device-d01505b03273",
+          "deviceName": "wyndam"
+        }
+      ],
+      "latestEntry": {
+        "snapshotId": "a10b54e3bcc5319fe4ed13731e7f8ee1deea8651",
+        "createdAt": 1781968914533,
+        "trigger": "message_received",
+        "triggerLabel": "收到消息",
+        "mode": "auto",
+        "customName": "",
+        "pinned": false,
+        "milestoneLabel": "",
+        "fingerprint": "b0b98604b127a2acc12d5ef92e3a3662f9cca000",
+        "messageCount": 43,
+        "lastMessagePreview": "【江棠的手指紧紧攥着那本红色的结婚证，指甲几乎要在封面上掐出印记。】 【她盯着皓腹肌下方那根依然坚挺、青筋暴起的巨物。】 【顶端的透明液体顺着柱身滑落，滴在真皮沙发上。】 【“射在上面。”江棠重复了一遍，胸口剧烈起伏，酒红色的真丝睡裙紧紧贴着她汗湿的肌肤，“快点。”】 【皓看着她。】 【他没有动。】 【他的手掌依然覆…",
+        "lastMessageName": "江棠",
+        "lastMessageAt": "2026-06-20T15:21:27.555Z",
+        "label": "江棠",
+        "source": {
+          "kind": "character",
+          "chatId": "江棠 - 2026-06-19@23h13m55s526ms",
+          "groupId": "",
+          "avatarUrl": "江棠.png",
+          "characterName": "江棠",
+          "groupName": "",
+          "userName": "皓",
+          "currentName": "江棠",
+          "aliasKey": "329d4d11aa78f183dc75",
+          "scopeKey": "329d4d11aa78f183dc75"
+        },
+        "resources": [
+          {
+            "kind": "character_card",
+            "role": "scope_character",
+            "hash": "b7b99d6a03e0eafc67ca4f0607cceb13fd6a931b",
+            "fileName": "江棠.png",
+            "extension": ".png",
+            "displayName": "江棠",
+            "avatarUrl": "江棠.png",
+            "ownerAvatarUrl": "",
+            "groupId": "",
+            "groupName": "",
+            "worldName": ""
+          }
+        ],
+        "resourceSummary": {
+          "totalCount": 1,
+          "characterCardCount": 1,
+          "worldInfoCount": 0,
+          "groupDefinitionCount": 0,
+          "personaAvatarCount": 0,
+          "personaProfileCount": 0
+        },
+        "publishedByDevices": [
+          "device-d01505b03273"
+        ]
+      },
+      "entries": [
+        {
+          "snapshotId": "a10b54e3bcc5319fe4ed13731e7f8ee1deea8651",
+          "createdAt": 1781968914533,
+          "trigger": "message_received",
+          "triggerLabel": "收到消息",
+          "mode": "auto",
+          "customName": "",
+          "pinned": false,
+          "milestoneLabel": "",
+          "fingerprint": "b0b98604b127a2acc12d5ef92e3a3662f9cca000",
+          "messageCount": 43,
+          "lastMessagePreview": "【江棠的手指紧紧攥着那本红色的结婚证，指甲几乎要在封面上掐出印记。】 【她盯着皓腹肌下方那根依然坚挺、青筋暴起的巨物。】 【顶端的透明液体顺着柱身滑落，滴在真皮沙发上。】 【“射在上面。”江棠重复了一遍，胸口剧烈起伏，酒红色的真丝睡裙紧紧贴着她汗湿的肌肤，“快点。”】 【皓看着她。】 【他没有动。】 【他的手掌依然覆…",
+          "lastMessageName": "江棠",
+          "lastMessageAt": "2026-06-20T15:21:27.555Z",
+          "label": "江棠",
+          "source": {
+            "kind": "character",
+            "chatId": "江棠 - 2026-06-19@23h13m55s526ms",
+            "groupId": "",
+            "avatarUrl": "江棠.png",
+            "characterName": "江棠",
+            "groupName": "",
+            "userName": "皓",
+            "currentName": "江棠",
+            "aliasKey": "329d4d11aa78f183dc75",
+            "scopeKey": "329d4d11aa78f183dc75"
+          },
+          "resources": [
+            {
+              "kind": "character_card",
+              "role": "scope_character",
+              "hash": "b7b99d6a03e0eafc67ca4f0607cceb13fd6a931b",
+              "fileName": "江棠.png",
+              "extension": ".png",
+              "displayName": "江棠",
+              "avatarUrl": "江棠.png",
+              "ownerAvatarUrl": "",
+              "groupId": "",
+              "groupName": "",
+              "worldName": ""
+            }
+          ],
+          "resourceSummary": {
+            "totalCount": 1,
+            "characterCardCount": 1,
+            "worldInfoCount": 0,
+            "groupDefinitionCount": 0,
+            "personaAvatarCount": 0,
+            "personaProfileCount": 0
+          },
+          "publishedByDevices": [
+            "device-d01505b03273"
+          ]
+        }
+      ]
+    },
+    {
+      "scopeId": "02107111f083f5ccf839",
+      "label": "我的妻子",
+      "source": {
+        "kind": "character",
+        "chatId": "我的妻子 - 2026-06-18@08h19m15s040ms",
+        "groupId": "",
+        "avatarUrl": "我的妻子.png",
+        "characterName": "我的妻子",
+        "groupName": "",
+        "userName": "皓",
+        "currentName": "我的妻子",
+        "aliasKey": "02107111f083f5ccf839",
+        "scopeKey": "02107111f083f5ccf839"
+      },
+      "updatedAt": 1781879543656,
+      "entryCount": 1,
+      "deviceCount": 1,
+      "devices": [
+        {
+          "deviceId": "device-d01505b03273",
+          "deviceName": "wyndam"
+        }
+      ],
+      "latestEntry": {
+        "snapshotId": "ce4b9d23633a4b3ad3919a51c7e7886e58790c2f",
+        "createdAt": 1781879543656,
+        "trigger": "manual",
+        "triggerLabel": "手动备份",
+        "mode": "manual",
+        "customName": "",
+        "pinned": false,
+        "milestoneLabel": "",
+        "fingerprint": "34d9c519a09b56342c42d995d530339f2f67363b",
+        "messageCount": 60,
+        "lastMessagePreview": "以下是用户的本轮输入： <本轮用户输入> 时间飞快过去一个月相安无事 </本轮用户输入> 以下输入的代码为接下来剧情相关记忆条目的对应的索引编码。注意它们仅为相关的过去记忆，你要结合它们里边的信息合理生成接下来的剧情： <recall> # 记忆召回 ## 从总结大纲索引 AM0001，(皓首次占有白染，奠定被迫关系…",
+        "lastMessageName": "皓",
+        "lastMessageAt": "2026-06-19T14:31:31.841Z",
+        "label": "我的妻子",
+        "source": {
+          "kind": "character",
+          "chatId": "我的妻子 - 2026-06-18@08h19m15s040ms",
+          "groupId": "",
+          "avatarUrl": "我的妻子.png",
+          "characterName": "我的妻子",
+          "groupName": "",
+          "userName": "皓",
+          "currentName": "我的妻子",
+          "aliasKey": "02107111f083f5ccf839",
+          "scopeKey": "02107111f083f5ccf839"
+        },
+        "resources": [
+          {
+            "kind": "character_card",
+            "role": "scope_character",
+            "hash": "d7237a9d4a775453e8bd48ec8e9fef90857556a3",
+            "fileName": "我的妻子.png",
+            "extension": ".png",
+            "displayName": "我的妻子",
+            "avatarUrl": "我的妻子.png",
+            "ownerAvatarUrl": "",
+            "groupId": "",
+            "groupName": "",
+            "worldName": ""
+          }
+        ],
+        "resourceSummary": {
+          "totalCount": 1,
+          "characterCardCount": 1,
+          "worldInfoCount": 0,
+          "groupDefinitionCount": 0,
+          "personaAvatarCount": 0,
+          "personaProfileCount": 0
+        },
+        "publishedByDevices": [
+          "device-d01505b03273"
+        ]
+      },
+      "entries": [
+        {
+          "snapshotId": "ce4b9d23633a4b3ad3919a51c7e7886e58790c2f",
+          "createdAt": 1781879543656,
+          "trigger": "manual",
+          "triggerLabel": "手动备份",
+          "mode": "manual",
+          "customName": "",
+          "pinned": false,
+          "milestoneLabel": "",
+          "fingerprint": "34d9c519a09b56342c42d995d530339f2f67363b",
+          "messageCount": 60,
+          "lastMessagePreview": "以下是用户的本轮输入： <本轮用户输入> 时间飞快过去一个月相安无事 </本轮用户输入> 以下输入的代码为接下来剧情相关记忆条目的对应的索引编码。注意它们仅为相关的过去记忆，你要结合它们里边的信息合理生成接下来的剧情： <recall> # 记忆召回 ## 从总结大纲索引 AM0001，(皓首次占有白染，奠定被迫关系…",
+          "lastMessageName": "皓",
+          "lastMessageAt": "2026-06-19T14:31:31.841Z",
+          "label": "我的妻子",
+          "source": {
+            "kind": "character",
+            "chatId": "我的妻子 - 2026-06-18@08h19m15s040ms",
+            "groupId": "",
+            "avatarUrl": "我的妻子.png",
+            "characterName": "我的妻子",
+            "groupName": "",
+            "userName": "皓",
+            "currentName": "我的妻子",
+            "aliasKey": "02107111f083f5ccf839",
+            "scopeKey": "02107111f083f5ccf839"
+          },
+          "resources": [
+            {
+              "kind": "character_card",
+              "role": "scope_character",
+              "hash": "d7237a9d4a775453e8bd48ec8e9fef90857556a3",
+              "fileName": "我的妻子.png",
+              "extension": ".png",
+              "displayName": "我的妻子",
+              "avatarUrl": "我的妻子.png",
+              "ownerAvatarUrl": "",
+              "groupId": "",
+              "groupName": "",
+              "worldName": ""
+            }
+          ],
+          "resourceSummary": {
+            "totalCount": 1,
+            "characterCardCount": 1,
+            "worldInfoCount": 0,
+            "groupDefinitionCount": 0,
+            "personaAvatarCount": 0,
+            "personaProfileCount": 0
+          },
+          "publishedByDevices": [
+            "device-d01505b03273"
+          ]
+        }
+      ]
+    }
+  ]
+}

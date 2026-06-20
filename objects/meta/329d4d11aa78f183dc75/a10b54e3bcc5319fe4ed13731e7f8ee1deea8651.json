@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "scopeId": "329d4d11aa78f183dc75",
+  "snapshotId": "a10b54e3bcc5319fe4ed13731e7f8ee1deea8651",
+  "label": "江棠",
+  "source": {
+    "kind": "character",
+    "chatId": "江棠 - 2026-06-19@23h13m55s526ms",
+    "groupId": "",
+    "avatarUrl": "江棠.png",
+    "characterName": "江棠",
+    "groupName": "",
+    "userName": "皓",
+    "currentName": "江棠",
+    "aliasKey": "329d4d11aa78f183dc75",
+    "scopeKey": "329d4d11aa78f183dc75"
+  },
+  "createdAt": 1781968914533,
+  "trigger": "message_received",
+  "triggerLabel": "收到消息",
+  "mode": "auto",
+  "customName": "",
+  "pinned": false,
+  "milestoneLabel": "",
+  "fingerprint": "b0b98604b127a2acc12d5ef92e3a3662f9cca000",
+  "messageCount": 43,
+  "lastMessagePreview": "【江棠的手指紧紧攥着那本红色的结婚证，指甲几乎要在封面上掐出印记。】 【她盯着皓腹肌下方那根依然坚挺、青筋暴起的巨物。】 【顶端的透明液体顺着柱身滑落，滴在真皮沙发上。】 【“射在上面。”江棠重复了一遍，胸口剧烈起伏，酒红色的真丝睡裙紧紧贴着她汗湿的肌肤，“快点。”】 【皓看着她。】 【他没有动。】 【他的手掌依然覆…",
+  "lastMessageName": "江棠",
+  "lastMessageAt": "2026-06-20T15:21:27.555Z",
+  "resources": [
+    {
+      "kind": "character_card",
+      "role": "scope_character",
+      "hash": "b7b99d6a03e0eafc67ca4f0607cceb13fd6a931b",
+      "fileName": "江棠.png",
+      "extension": ".png",
+      "displayName": "江棠",
+      "avatarUrl": "江棠.png",
+      "ownerAvatarUrl": "",
+      "groupId": "",
+      "groupName": "",
+      "worldName": ""
+    }
+  ],
+  "snapshotPath": "objects/snapshots/329d4d11aa78f183dc75/a10b54e3bcc5319fe4ed13731e7f8ee1deea8651.jsonl",
+  "publishedByDevices": [
+    {
+      "deviceId": "device-d01505b03273",
+      "deviceName": "wyndam",
+      "firstUploadedAt": 1781990798821,
+      "lastUploadedAt": 1781990798822
+    }
+  ],
+  "publishedFrom": {
+    "deviceId": "device-d01505b03273",
+    "deviceName": "wyndam",
+    "firstUploadedAt": 1781990798821,
+    "lastUploadedAt": 1781990798822
+  }
+}

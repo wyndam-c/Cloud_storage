@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "deviceId": "device-d01505b03273",
+  "deviceName": "wyndam",
+  "syncPinned": true,
+  "syncLatestStable": true,
+  "syncDrafts": false,
+  "updatedAt": 1781990798824,
+  "scopes": [
+    {
+      "scopeId": "02107111f083f5ccf839",
+      "label": "我的妻子",
+      "source": {
+        "kind": "character",
+        "chatId": "我的妻子 - 2026-06-18@08h19m15s040ms",
+        "groupId": "",
+        "avatarUrl": "我的妻子.png",
+        "characterName": "我的妻子",
+        "groupName": "",
+        "userName": "皓",
+        "currentName": "我的妻子",
+        "aliasKey": "02107111f083f5ccf839",
+        "scopeKey": "02107111f083f5ccf839"
+      },
+      "snapshotIds": [
+        "ce4b9d23633a4b3ad3919a51c7e7886e58790c2f"
+      ]
+    },
+    {
+      "scopeId": "274ea1014f581e078aae",
+      "label": "斗破苍穹",
+      "source": {
+        "kind": "character",
+        "chatId": "斗破苍穹 - 2026-06-10@00h55m50s830ms",
+        "groupId": "",
+        "avatarUrl": "斗破苍穹.png",
+        "characterName": "斗破苍穹",
+        "groupName": "",
+        "userName": "潇潇",
+        "currentName": "斗破苍穹",
+        "aliasKey": "274ea1014f581e078aae",
+        "scopeKey": "274ea1014f581e078aae"
+      },
+      "snapshotIds": [
+        "5c7f0996e7551acac9f07260f70d747ac09a5549"
+      ]
+    },
+    {
+      "scopeId": "329d4d11aa78f183dc75",
+      "label": "江棠",
+      "source": {
+        "kind": "character",
+        "chatId": "江棠 - 2026-06-19@23h13m55s526ms",
+        "groupId": "",
+        "avatarUrl": "江棠.png",
+        "characterName": "江棠",
+        "groupName": "",
+        "userName": "皓",
+        "currentName": "江棠",
+        "aliasKey": "329d4d11aa78f183dc75",
+        "scopeKey": "329d4d11aa78f183dc75"
+      },
+      "snapshotIds": [
+        "a10b54e3bcc5319fe4ed13731e7f8ee1deea8651"
+      ]
+    }
+  ]
+}

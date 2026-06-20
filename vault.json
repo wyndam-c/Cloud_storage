@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "plugin": "chat-vault",
+  "storage": "git-cloud-vault",
+  "repoKey": "a5bed22fe039bcae0119",
+  "branch": "main",
+  "createdAt": 1781990797749
+}

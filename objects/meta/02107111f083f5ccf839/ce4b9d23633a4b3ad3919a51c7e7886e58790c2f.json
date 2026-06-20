@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "scopeId": "02107111f083f5ccf839",
+  "snapshotId": "ce4b9d23633a4b3ad3919a51c7e7886e58790c2f",
+  "label": "我的妻子",
+  "source": {
+    "kind": "character",
+    "chatId": "我的妻子 - 2026-06-18@08h19m15s040ms",
+    "groupId": "",
+    "avatarUrl": "我的妻子.png",
+    "characterName": "我的妻子",
+    "groupName": "",
+    "userName": "皓",
+    "currentName": "我的妻子",
+    "aliasKey": "02107111f083f5ccf839",
+    "scopeKey": "02107111f083f5ccf839"
+  },
+  "createdAt": 1781879543656,
+  "trigger": "manual",
+  "triggerLabel": "手动备份",
+  "mode": "manual",
+  "customName": "",
+  "pinned": false,
+  "milestoneLabel": "",
+  "fingerprint": "34d9c519a09b56342c42d995d530339f2f67363b",
+  "messageCount": 60,
+  "lastMessagePreview": "以下是用户的本轮输入： <本轮用户输入> 时间飞快过去一个月相安无事 </本轮用户输入> 以下输入的代码为接下来剧情相关记忆条目的对应的索引编码。注意它们仅为相关的过去记忆，你要结合它们里边的信息合理生成接下来的剧情： <recall> # 记忆召回 ## 从总结大纲索引 AM0001，(皓首次占有白染，奠定被迫关系…",
+  "lastMessageName": "皓",
+  "lastMessageAt": "2026-06-19T14:31:31.841Z",
+  "resources": [
+    {
+      "kind": "character_card",
+      "role": "scope_character",
+      "hash": "d7237a9d4a775453e8bd48ec8e9fef90857556a3",
+      "fileName": "我的妻子.png",
+      "extension": ".png",
+      "displayName": "我的妻子",
+      "avatarUrl": "我的妻子.png",
+      "ownerAvatarUrl": "",
+      "groupId": "",
+      "groupName": "",
+      "worldName": ""
+    }
+  ],
+  "snapshotPath": "objects/snapshots/02107111f083f5ccf839/ce4b9d23633a4b3ad3919a51c7e7886e58790c2f.jsonl",
+  "publishedByDevices": [
+    {
+      "deviceId": "device-d01505b03273",
+      "deviceName": "wyndam",
+      "firstUploadedAt": 1781990798086,
+      "lastUploadedAt": 1781990798087
+    }
+  ],
+  "publishedFrom": {
+    "deviceId": "device-d01505b03273",
+    "deviceName": "wyndam",
+    "firstUploadedAt": 1781990798086,
+    "lastUploadedAt": 1781990798087
+  }
+}
